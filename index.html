@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indian Stock Analysis Report — May 2026</title>
+  <link rel="stylesheet" href="Style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="report-header">
+  <div class="header-badge">Equity Research · India</div>
+  <h1 class="report-title">Stock <span>Analysis</span><br>Report</h1>
+  <p class="report-subtitle">NSE · BSE · Comprehensive Fundamental & Technical Review</p>
+  <div class="header-meta">
+    <div class="meta-item"><strong>Date</strong>May 20, 2026</div>
+    <div class="meta-item"><strong>Stocks Covered</strong>TCS · INFY · RELIANCE</div>
+    <div class="meta-item"><strong>Exchange</strong>NSE / BSE</div>
+    <div class="meta-item"><strong>Currency</strong>Indian Rupee (₹)</div>
+    <div class="meta-item"><strong>Period</strong>FY2025–2026</div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- EXECUTIVE SUMMARY -->
+  <div class="section">
+    <div class="section-label">01 — Overview</div>
+    <h2 class="section-title">Executive Summary</h2>
+    <div class="conclusion-box" style="border-left-color:#4fd1c5">
+      <div class="conclusion-title">Three Bluechip Giants Under the Microscope</div>
+      <p class="conclusion-text">
+        This report examines <strong style="color:var(--accent)">Tata Consultancy Services (TCS)</strong>, <strong style="color:var(--accent)">Infosys (INFY)</strong>, and <strong style="color:var(--accent)">Reliance Industries (RELIANCE)</strong> — three of India's most-valued companies spanning the IT services and diversified conglomerate sectors. As of May 2026, Indian IT stocks are navigating headwinds from a stronger rupee, cautious discretionary spending by global clients, and the transformative (and disruptive) impact of AI on delivery models. Reliance, meanwhile, continues its multi-segment growth across energy, retail, and Jio telecom. Despite sector-wide pressure, each stock offers a distinct risk-return profile for investors with different time horizons.
+      </p>
+    </div>
+  </div>
+
+  <!-- STOCK CARDS -->
+  <div class="section">
+    <div class="section-label">02 — Stock Profiles</div>
+    <h2 class="section-title">Individual Stock Snapshots</h2>
+    <div class="stock-grid">
+
+      <!-- TCS -->
+      <div class="stock-card">
+        <div class="card-header">
+          <div>
+            <div class="stock-ticker">NSE: TCS</div>
+            <div class="stock-name">Tata Consultancy Services</div>
+            <div class="stock-sector">IT Services · Large Cap</div>
+          </div>
+          <div class="price-badge">
+            <div class="price-value">₹3,540</div>
+            <div class="price-change change-neg">▼ −8.2% YTD</div>
+          </div>
+        </div>
+        <div class="card-metrics">
+          <div class="metric">
+            <div class="metric-label">P/E Ratio</div>
+            <div class="metric-value">21.85x</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Market Cap</div>
+            <div class="metric-value">₹12.8L Cr</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">52W High</div>
+            <div class="metric-value">₹4,592</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">52W Low</div>
+            <div class="metric-value">₹3,310</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">EPS (TTM)</div>
+            <div class="metric-value">₹161.9</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Dividend Yield</div>
+            <div class="metric-value">1.75%</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Revenue (FY25)</div>
+            <div class="metric-value">₹2,55,324 Cr</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Rating</div>
+            <div class="metric-value"><span class="pill pill-buy">Attractive</span></div>
+          </div>
+        </div>
+        <div class="card-chart">
+          <canvas id="tcsSparkline" height="60"></canvas>
+        </div>
+      </div>
+
+      <!-- INFY -->
+      <div class="stock-card">
+        <div class="card-header">
+          <div>
+            <div class="stock-ticker">NSE: INFY</div>
+            <div class="stock-name">Infosys Limited</div>
+            <div class="stock-sector">IT Services · Large Cap</div>
+          </div>
+          <div class="price-badge">
+            <div class="price-value">₹1,142</div>
+            <div class="price-change change-neg">▼ −29.2% YoY</div>
+          </div>
+        </div>
+        <div class="card-metrics">
+          <div class="metric">
+            <div class="metric-label">P/E Ratio</div>
+            <div class="metric-value">15.39x</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Market Cap</div>
+            <div class="metric-value">₹4,85,418 Cr</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">52W High</div>
+            <div class="metric-value">₹1,728</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">52W Low</div>
+            <div class="metric-value">₹1,089</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">EPS (TTM)</div>
+            <div class="metric-value">₹74.2</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Dividend Yield</div>
+            <div class="metric-value">3.01%</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Revenue (FY25)</div>
+            <div class="metric-value">₹1,62,990 Cr</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Rating</div>
+            <div class="metric-value"><span class="pill pill-hold">Fair</span></div>
+          </div>
+        </div>
+        <div class="card-chart">
+          <canvas id="infySparkline" height="60"></canvas>
+        </div>
+      </div>
+
+      <!-- RELIANCE -->
+      <div class="stock-card">
+        <div class="card-header">
+          <div>
+            <div class="stock-ticker">NSE: RELIANCE</div>
+            <div class="stock-name">Reliance Industries</div>
+            <div class="stock-sector">Conglomerate · Mega Cap</div>
+          </div>
+          <div class="price-badge">
+            <div class="price-value">₹1,592</div>
+            <div class="price-change change-pos">▲ +11.4% 1Y</div>
+          </div>
+        </div>
+        <div class="card-metrics">
+          <div class="metric">
+            <div class="metric-label">P/E Ratio</div>
+            <div class="metric-value">23.4x</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Market Cap</div>
+            <div class="metric-value">₹18.75L Cr</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">52W High</div>
+            <div class="metric-value">₹1,748</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">52W Low</div>
+            <div class="metric-value">₹1,156</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">EPS (TTM)</div>
+            <div class="metric-value">₹68.1</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Dividend Yield</div>
+            <div class="metric-value">0.42%</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Revenue (FY25)</div>
+            <div class="metric-value">₹9,14,200 Cr</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Rating</div>
+            <div class="metric-value"><span class="pill pill-watch">Watch</span></div>
+          </div>
+        </div>
+        <div class="card-chart">
+          <canvas id="relSparkline" height="60"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PRICE TREND CHART -->
+  <div class="section">
+    <div class="section-label">03 — Price Analysis</div>
+    <h2 class="section-title">12-Month Price Trends</h2>
+    <div class="chart-container">
+      <div class="chart-title">Normalised Price Performance (May 2025 = 100)</div>
+      <canvas id="priceChart" height="320"></canvas>
+    </div>
+  </div>
+
+  <!-- PE & MARKET CAP COMPARISON -->
+  <div class="section">
+    <div class="section-label">04 — Valuation</div>
+    <h2 class="section-title">P/E Ratio & Market Capitalisation</h2>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:32px">
+      <div class="chart-container">
+        <div class="chart-title">P/E Ratio Comparison</div>
+        <canvas id="peChart" height="260"></canvas>
+      </div>
+      <div class="chart-container">
+        <div class="chart-title">Market Cap (₹ Lakh Crore)</div>
+        <canvas id="mcapChart" height="260"></canvas>
+      </div>
+    </div>
+
+    <!-- COMPARISON TABLE -->
+    <div class="table-wrapper">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Price (₹)</th>
+            <th>P/E</th>
+            <th>P/B</th>
+            <th>Market Cap</th>
+            <th>1Y Return</th>
+            <th>Revenue FY25</th>
+            <th>Net Profit FY25</th>
+            <th>Rating</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>TCS</strong></td>
+            <td>₹3,540</td>
+            <td>21.85x</td>
+            <td>14.2x</td>
+            <td>₹12.8L Cr</td>
+            <td><span style="color:var(--red)">−8.2%</span></td>
+            <td>₹2,55,324 Cr</td>
+            <td>₹46,099 Cr</td>
+            <td><span class="pill pill-buy">Attractive</span></td>
+          </tr>
+          <tr>
+            <td><strong>INFY</strong></td>
+            <td>₹1,142</td>
+            <td>15.39x</td>
+            <td>5.16x</td>
+            <td>₹4,85,418 Cr</td>
+            <td><span style="color:var(--red)">−29.2%</span></td>
+            <td>₹1,62,990 Cr</td>
+            <td>₹26,713 Cr</td>
+            <td><span class="pill pill-hold">Fair</span></td>
+          </tr>
+          <tr>
+            <td><strong>RELIANCE</strong></td>
+            <td>₹1,592</td>
+            <td>23.4x</td>
+            <td>2.1x</td>
+            <td>₹18.75L Cr</td>
+            <td><span style="color:var(--green)">+11.4%</span></td>
+            <td>₹9,14,200 Cr</td>
+            <td>₹79,020 Cr</td>
+            <td><span class="pill pill-watch">Watch</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PERFORMANCE INDICATORS -->
+  <div class="section">
+    <div class="section-label">05 — Performance Indicators</div>
+    <h2 class="section-title">Key Performance Metrics</h2>
+    <div class="chart-container">
+      <div class="chart-title">Revenue Growth · Profit Margin · ROE — Radar Comparison</div>
+      <canvas id="radarChart" height="340"></canvas>
+    </div>
+  </div>
+
+  <!-- RECENT NEWS -->
+  <div class="section">
+    <div class="section-label">06 — Market Intelligence</div>
+    <h2 class="section-title">Recent News & Developments</h2>
+    <div class="news-grid">
+      <div class="news-card">
+        <div class="news-stock-tag">TCS · May 2026</div>
+        <div class="news-headline">TCS Announces ₹31/Share Final Dividend; AGM Scheduled June 9, 2026 via Video Conferencing</div>
+        <div class="news-meta"><span class="news-sentiment sentiment-pos"></span>Positive · Shareholder Returns</div>
+      </div>
+      <div class="news-card">
+        <div class="news-stock-tag">TCS · Apr 2026</div>
+        <div class="news-headline">TCS Enters Strategic AI Partnership with Siemens Energy to Lead Industrial Transformation</div>
+        <div class="news-meta"><span class="news-sentiment sentiment-pos"></span>Positive · AI Expansion</div>
+      </div>
+      <div class="news-card">
+        <div class="news-stock-tag">INFY · May 2026</div>
+        <div class="news-headline">Infosys Completes Acquisition of Optimum Healthcare IT, Expanding Digital Health Capabilities</div>
+        <div class="news-meta"><span class="news-sentiment sentiment-pos"></span>Positive · M&A Activity</div>
+      </div>
+      <div class="news-card">
+        <div class="news-stock-tag">INFY · May 2026</div>
+        <div class="news-headline">Goldman Sachs Retains Neutral Rating on Infosys; Target Price ₹1,290 Amid Cautious Outlook</div>
+        <div class="news-meta"><span class="news-sentiment sentiment-neu"></span>Neutral · Analyst Coverage</div>
+      </div>
+      <div class="news-card">
+        <div class="news-stock-tag">RELIANCE · Mar 2026</div>
+        <div class="news-headline">Reliance Market Cap at ₹18.75T; 11.35% Growth in One Year Outpacing IT Peers</div>
+        <div class="news-meta"><span class="news-sentiment sentiment-pos"></span>Positive · Market Position</div>
+      </div>
+      <div class="news-card">
+        <div class="news-stock-tag">IT SECTOR · May 2026</div>
+        <div class="news-headline">FPIs Reduce Stakes in TCS, INFY, Reliance — Shift Toward Domestic Growth Sectors</div>
+        <div class="news-meta"><span class="news-sentiment sentiment-neg"></span>Cautious · FPI Outflows</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONCLUSION -->
+  <div class="section">
+    <div class="section-label">07 — Conclusion</div>
+    <h2 class="section-title">Investment Conclusion & Outlook</h2>
+
+    <div class="conclusion-box">
+      <div class="conclusion-title">TCS — Resilient Market Leader, Attractive Entry Point</div>
+      <p class="conclusion-text">
+        TCS maintains its position as India's most profitable IT firm and continues to post consistent revenue growth (~8% YoY). Its P/E of 21.85x is below its 5-year average of ~28x, presenting a potentially attractive entry for long-term investors. The recently announced ₹31/share dividend and the AI partnership with Siemens Energy signal both shareholder commitment and strategic positioning. Despite short-term headwinds from global client discretionary spending cuts, TCS's diversified client base and $10B+ deal pipeline provide a buffer. <strong style="color:var(--green)">Rating: BUY for a 12–18 month horizon.</strong>
+      </p>
+    </div>
+
+    <div class="conclusion-box" style="border-left-color:var(--yellow)">
+      <div class="conclusion-title">Infosys — Value Emerging, But Caution Warranted</div>
+      <p class="conclusion-text">
+        Infosys has underperformed the Sensex materially in FY26, declining ~29% YoY to trade near its 52-week low of ₹1,089. Its P/E of 15.39x — 33% below its 10-year median — signals deep value, and GuruFocus rates INFY as significantly undervalued vs its GF Value of $19.14 (vs current ~$12). The Optimum Healthcare IT acquisition diversifies revenue but near-term IT discretionary spending remains soft. With Goldman Sachs holding Neutral at ₹1,290 target, upside exists but requires a sectoral tailwind. <strong style="color:var(--yellow)">Rating: HOLD — accumulate on further weakness below ₹1,100.</strong>
+      </p>
+    </div>
+
+    <div class="conclusion-box" style="border-left-color:var(--accent2)">
+      <div class="conclusion-title">Reliance Industries — Diversified Moat, Long-Term Story Intact</div>
+      <p class="conclusion-text">
+        Reliance is the only stock of the three to deliver positive 1-year returns (+11.4%), underpinned by Jio's telecom dominance, retail expansion, and a stabilising O2C (oil-to-chemicals) segment. At a P/E of ~23x and a market cap of ₹18.75 lakh crore, it commands a premium vs IT peers, but its multi-decade runway in green energy (RIL's massive renewable investment cycle) and Jio Financial Services justify the multiple. FPI selling is a short-term risk. <strong style="color:var(--accent2)">Rating: WATCH — add on dips below ₹1,500.</strong>
+      </p>
+    </div>
+
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong> This report is prepared for educational and informational purposes only. It does not constitute financial advice, a solicitation to buy or sell securities, or a recommendation from any registered investment advisor. Past performance is not indicative of future results. All price data and financial metrics are sourced from publicly available information (NSE, BSE, Screener.in, ICICI Direct, Groww) as of May 2026. Investors should conduct their own due diligence before making any investment decisions.
+    </div>
+  </div>
+
+</div><!-- end container -->
+
+<div class="report-footer">
+  <div class="footer-text">Stock Analysis Report · Indian Equity Markets · May 2026</div>
+  <div class="footer-text">Data: NSE · BSE · Screener.in · ICICI Direct · MarketsMojo</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
